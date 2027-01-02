@@ -1,0 +1,20 @@
+{
+ "corpus_version": 1,
+ "created": "2026-12-04",
+ "built_with": {
+  "cv_version": "0.10.31",
+  "cv_commit": ""
+ },
+ "note": "",
+ "base": 37,
+ "items": [
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/nan_wyg_daizhige.txt",
+   "size": 2270991,
+   "sha256": "b91d92f5242c6e3ed43b632b0409204fa2ac69c58a8ffcebcd23e2d6e87630ef",
+   "store": "r2"
+  }
+ ]
+}
